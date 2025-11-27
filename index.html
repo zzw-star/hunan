@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>湖南-首页</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=ZCOOL+XiaoWei&display=swap');
+
+        /* 页面全屏 + 这张图作为背景 */
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            /* 替换为你这张图的实际路径（比如images文件夹下的hunan-bg.jpg） */
+           
+            background-size: cover; /* 背景图铺满页面 */
+        }
+
+        /* 标题区（全屏居中） */
+        .title-area {
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* 行楷标题 */
+        .welcome-title {
+            font-family: 'ZCOOL XiaoWei', serif;
+            font-size: clamp(4rem, 15vw, 10rem);
+            color: #333;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            margin: 0;
+        }
+
+        /* 导航（顶部固定） */
+        .nav {
+            position: absolute;
+            top: 20px;
+            text-align: center;
+            width: 100%;
+        }
+        .nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #555;
+            font-size: 16px;
+        }
+        .nav a:hover {
+            color: #27a5d8;
+        }
+    </style>
+</head>
+<body background="8827C8CC9E03BFE2A159FE2855D4E8E7.jpg">
+    <div class="nav">
+        <h1>我的家乡--湖南</h1>
+        <a href="地理位置.html">地理位置</a>
+        <a href="旅游景点.html">旅游景点</a>
+        <a href="特色美食.html">特色美食</a>
+        <a href="发展前途.html">发展前途</a>
+        <a href="人间烟火.html">人间烟火</a>
+    </div>
+
+    <div class="title-area">
+        <h1 class="welcome-title">湖南欢迎您</h1>
+    </div>
+</body>
+</html>
